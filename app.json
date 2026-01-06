@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Bondy App",
+    "slug": "bondy-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/bondy-logo.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/bondy-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0E27"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bondy.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/bondy-logo.png",
+        "backgroundColor": "#0A0E27"
+      },
+      "package": "com.bondy.app"
+    },
+    "web": {
+      "favicon": "./assets/bondy-logo.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b1e2eaf8-d775-4fca-9a93-fc37d2d8a896"
+      }
+    }
+  }
+}
